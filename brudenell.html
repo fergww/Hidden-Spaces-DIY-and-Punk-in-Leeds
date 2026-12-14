@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brudenell Social Club</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Burger Menu -->
+
+  <button class="burger-btn" id="burgerBtn" aria-label="Open navigation menu" aria-expanded="false">
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+  </button>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <nav class="nav-drawer" id="navDrawer" aria-label="Main navigation">
+    <ul class="nav-list">
+      <li><a href="brudenell.html">The Brudenell</a></li>
+      <li><a href="wharf.html">Wharf Chambers</a></li>
+      <li><a href="damagedgoods.html">Damaged Goods</a></li>
+      <li><a href="index.html">Back to Home</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- Spotify Player-->
+  <div class="spotify-player">
+    <iframe 
+      data-testid="embed-iframe" 
+      style="border-radius:12px" 
+      src="https://open.spotify.com/embed/playlist/1qRBQwtFGdXBfRICNpIGdI?utm_source=generator&si=307de72195d5479f" 
+      width="100%" 
+      height="152" 
+      frameBorder="0" 
+      allowfullscreen="" 
+      allow="autoplay; 
+      clipboard-write; 
+      encrypted-media; 
+      fullscreen; 
+      picture-in-picture" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+    <!-- the banner for each venue page goes here-->
+    <header class="venue-hero">
+        <img src="images/budenell-brick-wall.png" alt="The back wall of the Brudenell Social Club stage" class="venue-hero-bg">
+        <img src="images/brude-logo-white.png" alt="The Brudenell Social Club logo" class="venue-hero-logo">
+    </header>
+
+    <!-- the venue intro paragraph section goes here-->
+
+    <section class="venue-intro">
+        <div class="venue-intro-layout">
+            <div class="venue-intro-text">
+                <h2>WELCOME TO THE BRUDENELL SOCIAL CLUB</h2>
+                <p>Opened in 1913 “The Brude” operated for decades as a regular working men's club</p> 
+                <p>When taken over by the Clark family in 1992 the Brudenell underwent a transformation.</p>
+                <p>While still managing to keep all of its original down-to-earth charm, the pub opened its doors to live music, hosting gigs from local DIY promotors.</p> 
+                <p>Things were taken up a gear in 2004 when Nathan Clark took over the venue. They began promoting their own gigs, becoming the heart of the Leeds music scene.</p>  
+            </div>
+            
+            <div class="venue-intro-photo">
+                <img src="images/brude-outside.png" alt="The enterance to the Brudenell Social Club">
+            </div>
+        </div>
+    </section>
+
+    <!-- archives poster sections   -->
+    <section class="archives-section">
+        <div class="archives-header">
+            <h2>FROM THE ARCHIVES:</h2>
+        </div>
+
+        <div class="archives-image">
+            <img src="images/archive-posters-brude.png" alt="A brick wall with posters from past gigs at The Brudenell, featuring Shoen Knife, The Fall, The Dickies, and Osees."> 
+        </div>
+    </section>
+    
+    <!-- hidden history & where to find it in two columns on dekstop and single on mobile-->
+    <section class="venue-details-flexbox">
+
+        <!--Hidden history section (left column)-->
+        <div class="grey-box history-box">
+            <h2 class="cutout-heading">THE HIDDEN HISTORY!</h2>
+
+            <p>Legendary DJ John Peel is often quoted as saying “LS6 has more bands per capita than anywhere else in the UK”. If true then most of will have been found at The Brudenall Social Club at some point.</p>
+            <p>Based in Hyde Park, “The Brude” sits in the centre of a wealth of Leeds musical history.</p>
+            <p>In 1986 legendary hardcore vocalist Henry Rollins moved in around the corner following the breakup of Black Flag. Here he would play with local musicians, and record his debut solo album.</p>
+            <p>LS6 also became a hub for the Rock Against Racism movement in the 1980s, hosting parties on Woodhouse Moore and all day gigs at the adjoining Royal Park pub, whoes basement was also once home to many sweaty punk rock shows.</p>
+        </div>
+
+        <!--Where to find it section (right column)-->
+        <div class="grey-box location-box">
+            <h2>WHERE TO FIND IT</h2>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2355.8553806933814!2d-1.5733205874467806!3d53.809857039826035!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48795eb3bca34c93%3A0xcab53c6289a2ceea!2sBrudenell%20Social%20Club!5e0!3m2!1sen!2sdk!4v1797247951998!5m2!1sen!2sdk" 
+                    width="600" 
+                    height="450" 
+                    style="border: 1px solid black;" 
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    title="A map showing The Brudenell Social Club">
+                </iframe>
+            </div>
+
+            <p class="venue-address"> 33 Queen's Road, Leeds, LS6 1NY, UK</p>
+
+            <div class="transport-box">
+                <ul>
+                    <li>20 mins on foot from Leeds city centre</li>
+                    <li>Bus 56 runs from Leeds city centre</li>
+                    <li>Parking available - limited spaces</li>
+                    <li>Opening Hours:<br>
+                        Sunday-Thursday 12:00-00:00<br>
+                        Friday-Saturday: 12:00-01:00</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events - this is a fake widget / placeholder -->
+     <section class="events-section">
+        <div class="grey-box">
+            <h2>UPCOMING EVENTS</h2>
+            <div class="events-fake-widget">
+                <img src="images/brude-upcoming-events.png" alt="Future events at The Brudenell">
+            </div>
+        </div>
+     </section>
+
+    <!-- FAQs-->
+
+     <section class="faq-section">
+    <h2>FAQ</h2>
+
+    <div class="grey-box faq-container">
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>Are there any restrictions or entry requirements for the venue?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+          <p>There are no restrictions, however please note that the venue is a working pub and therefore reserves the right to refuse entry to those under the age of 18 or unable to produce ID.</p>
+          <p>Events are ticketed and it is not always possible to buy tickets on the door. The venue always reserves the right to refuse entry. </p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>How accessible is the venue, and is it easy to find?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+          <p>Level access at the venue is excellent, with level access at the main and side entrances as well as to the two main performance rooms.</p> 
+          <p>There is a tiered floor in the main gig room, with a raised section to the rear of the room, and a step down to the floor of the billiard room.</p>
+          <p>The venue is very easy to find and can be seen and accessed from the main road.</p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>What is the venue known for? What kind of music and scene should I expect?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+            <p>The Brudenell is known for its eclectic and extensive program of gigs, sometimes hosting up to 3 shows in one night!</p>
+            <p>The Brudenell welcomes a mixed crowd of all ages and creeds.</p>
+            <p>The classic Leeds sounds of post-punk, Sprechgesang, and noise rock that The Brudenell has helped to incubate since the 90s is alive at well at the social club.</p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>How are the facilities? Is there a bar and if so what is available?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+            <p>The bar serves a huge range of alcoholic and non alcoholic drinks including Guinness and local ales.</p>
+            <p>Pies from Pie Minster are served from open until 9pm with a seasonal menu and classic bar snacks are always available. Outside food is also tolerated in the venue within reason.</p>
+            <p>The venue has three toilet blocks with one disabled cubicle accessible next to The Community Room.</p>
+            <p> There is a pool/billiard room with pool, snooker, darts and pinball.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+  <div class="venue-logos">
+    <a href="brudenell.html" class="logo-links">
+      <img src="images/brudelogo.png" alt="The Brudenell Social Club logo">
+    </a>
+    <a href="wharf.html" class="logo-links">
+      <img src="images/wharflogo.png" alt="Wharf Chambers logo">
+    </a>
+    <a href="damagedgoods.html" class="logo-links">
+      <img src="images/dglogo.png" alt="Damaged Goods logo">
+    </a>
+  </div>
+
+  <div class="footer-bar">
+    <p>Leeds Independent Music Venues and History Archive &copy; 2026</p>
+    <p> Created by Fergus Coates in collaboration with Leeds City Council.</p>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

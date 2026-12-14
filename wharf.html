@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wharf Chambers</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Burger Menu -->
+
+  <button class="burger-btn" id="burgerBtn" aria-label="Open navigation menu" aria-expanded="false">
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+  </button>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <nav class="nav-drawer" id="navDrawer" aria-label="Main navigation">
+    <ul class="nav-list">
+      <li><a href="brudenell.html">The Brudenell</a></li>
+      <li><a href="wharf.html">Wharf Chambers</a></li>
+      <li><a href="damagedgoods.html">Damaged Goods</a></li>
+      <li><a href="index.html">Back to Home</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- Spotify Player-->
+  <div class="spotify-player">
+    <iframe 
+      data-testid="embed-iframe" 
+      style="border-radius:12px" 
+      src="https://open.spotify.com/embed/playlist/1qRBQwtFGdXBfRICNpIGdI?utm_source=generator&si=307de72195d5479f" 
+      width="100%" 
+      height="152" 
+      frameBorder="0" 
+      allowfullscreen="" 
+      allow="autoplay; 
+      clipboard-write; 
+      encrypted-media; 
+      fullscreen; 
+      picture-in-picture" 
+      loading="lazy">
+    </iframe>
+  </div>
+
+    <!-- the banner for each venue page goes here-->
+    <header class="venue-hero">
+        <img src="images/wharf-floor.png" alt="The floor of Wharf Chambers gig room" class="venue-hero-bg">
+        <img src="images/wharflogo.png" alt="The Wharf Chambers logo" class="venue-hero-logo">
+    </header>
+
+    <!-- the venue intro paragraph section goes here-->
+
+    <section class="venue-intro">
+        <div class="venue-intro-layout">
+            <div class="venue-intro-text">
+                <h2>STEP ON INTO WHARF CHAMBERS</h2>
+                <p>Rising from the ashes of The Commonplace, Wharf opened its doors in 2013 with a renewed focus on inclusive live events and workshops.</p> 
+                <p>With a strict policy of inclusivity and accessibility Wharf is a home for radical politics and radical music.</p>
+                <p>Located in a former Victorian pork pie factory, Wharf still exhibits its industrial past, with its white tiled bar offering a range of alcoholic and non-alcoholic drinks, and its iconic terracotta tiled gig room floor.</p> 
+            </div>
+            
+            <div class="venue-intro-photo">
+                <img src="images/wharf-enterance.png" alt="The enterance to Wharf Chambers">
+            </div>
+        </div>
+    </section>
+
+    <!-- archives poster sections   -->
+    <section class="archives-section">
+        <div class="archives-header">
+            <h2>FROM THE ARCHIVES:</h2>
+        </div>
+
+        <div class="archives-image">
+            <img src="images/archive-posters-wharf.png" alt="A brick wall with posters from past gigs at Wharf Chambers, featuring Boy Harsher, OMNI, Newtown Neurotics, and Drahla."> 
+        </div>
+    </section>
+    
+    <!-- hidden history & where to find it in two columns on dekstop and single on mobile-->
+    <section class="venue-details-flexbox">
+
+        <!--Hidden history section (left column)-->
+        <div class="grey-box history-box">
+            <h2 class="cutout-heading">THE HIDDEN HISTORY!</h2>
+                <p>Bases in Leeds City Centre, Wharf Chambers shares its post code with some hallowed ground.</p>
+                <p>Just a short walk away is The Merrion Centre, an unsuspecting 1960s retail relic, this was once home to Le Phonographique, a club and disco that birthed the goth movement of the 1980s. Bands such as Sisters of Mercy and Soft Cell started at the club. </p>
+                <p>Pop across the road and you can find The Fenton pub. Now a sleepy boozer filled with locals and students, in the 1970s it was the home of The Mekons and Gang Of Four. Two legendary post-punk bands who as well as playing there regularly, also practiced in the attic next door, even sharing their instruments.</p>
+        </div>
+
+        <!--Where to find it section (right column)-->
+        <div class="grey-box location-box">
+            <h2>WHERE TO FIND IT</h2>
+
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2356.6604413076852!2d-1.540450523015362!3d53.79553084101903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48795c177cf831c7%3A0x8004017a14c832a2!2sWharf%20Chambers!5e0!3m2!1sen!2sdk!4v1797252161414!5m2!1sen!2sdk" 
+                    width="600" 
+                    height="450" 
+                    style="border: 1px solid black;" 
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    title="A map showing Wharf Chambers">
+                </iframe>
+            </div>
+
+            <p class="venue-address"> 23-25 Wharf St, Leeds LS2 7EQ, UK</p>
+
+            <div class="transport-box">
+                <ul>
+                    <li>10 mins walk from Leeds City Train Station</li>
+                    <li>3 mins walk from Leeds City Bus Station</li>
+                    <li>No onsite parking available</li>
+                    <li>Opening Hours:<br>
+                        Monday-Tuesday: CLOSED<br>
+                        Wednesday-Thursday: 17:00-23:00<br>
+                        Friday-Saturday: 15:00-04:00<br>
+                        Sunday: 15:00-23:00</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events - this is a fake widget / placeholder -->
+     <section class="events-section">
+        <div class="grey-box">
+            <h2>UPCOMING EVENTS</h2>
+            <div class="events-fake-widget">
+                <img src="images/wharf-upcoming-events.png" alt="Future events at Wharf Chambers">
+            </div>
+        </div>
+     </section>
+
+    <!-- FAQs-->
+
+     <section class="faq-section">
+    <h2>FAQ</h2>
+
+    <div class="grey-box faq-container">
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>Are there any restrictions or entry requirements for the venue?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+            <p>Yes, Wharf Chambers is a members club and you must be a member or a guest of a member to attend.</p>
+            <p>Membership costs £2.00 and lasts for a year, you must buy a membership at least 24hours before attending. Members can bring up to 3 guests at a time.</p>
+            <p>Wharf Chambers is strictly 18+</p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>How accessible is the venue, and is it easy to find?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+          <p>Wharf Chambers easy easy to find located on Wharf Street at the end of Kirkgate by the Duck and Drake pub.</p>
+          <p>There is an accessible back entrance to the venue that enters via the back patio and smoking area. It can be found via the side street to the left of the main entrance.</p>
+          <p>Once inside there is ramped access throughout.</p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>What is the venue known for? What kind of music and scene should I expect?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+            <p>Wharf Chambers is well known for its no nonsense attitude to inclusivity. It welcomes all, and has a strict safer spaces policy and will not tolerate discrimination of any kind.</p>
+            <p>It is known of being home to experimental music and art, with many of its gigs assisted by Theo Gowans of local noise project Territorial Gobbing.</p>
+            <p>It is a home for etreme sounds and experimentation (of all kinds!).</p>
+        </div>
+      </div>
+
+      <div class="decade-box faq-item">
+        <button class="decade-btn faq-btn" aria-expanded="false">
+          <span>How are the facilities? Is there a bar and if so what is available?</span>
+          <span class="arrow-icon">&#9660;</span>
+        </button>
+        <div class="decade-content">
+            <p>Wharf Chambers is home to an extensive bar, featuring 4 beers on tap and many more available in the fridge. There are also many alcohol free options available, such as the ever popular Club-Mate!</p>
+            <p>Food is available on occasion with advertised pop-up events. Otherwise there are many local takeaways.</p>
+            <p>There is a large patio to the rear with outdoor seating, and a single block of toilets inside.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer class="site-footer">
+  <div class="venue-logos">
+    <a href="brudenell.html" class="logo-links">
+      <img src="images/brudelogo.png" alt="The Brudenell Social Club logo">
+    </a>
+    <a href="wharf.html" class="logo-links">
+      <img src="images/wharflogo.png" alt="Wharf Chambers logo">
+    </a>
+    <a href="damagedgoods.html" class="logo-links">
+      <img src="images/dglogo.png" alt="Damaged Goods logo">
+    </a>
+  </div>
+
+  <div class="footer-bar">
+    <p>Leeds Independent Music Venues and History Archive &copy; 2026</p>
+    <p> Created by Fergus Coates in collaboration with Leeds City Council.</p>
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
