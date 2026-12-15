@@ -99,7 +99,7 @@ h1, h2, h3 {
 
 .intro-text p {
   margin: 0 0 18px 0;
-  font-size: inherit; /* This should take it from the main body class and keep it reponsive now*/
+  font-size: inherit; /* This should take it from the main body class and keep it reponsive now (fingers crossed)*/
   line-height: 1.55;
 }
 
