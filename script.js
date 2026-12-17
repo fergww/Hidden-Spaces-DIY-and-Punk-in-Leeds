@@ -1,7 +1,7 @@
 // selects all the decade buttons for dropdown
 const decadeButtons = document.querySelectorAll('.decade-btn');
 
-// Loops through each button checking for clicks
+// loops through each button checking for clicks
 decadeButtons.forEach((button) => {
   button.addEventListener('click', () => {
     const parentBox = button.parentElement;
